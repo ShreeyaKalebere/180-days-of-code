@@ -1,9 +1,17 @@
 // Day 57: Nth Fibonacci Number (Recursion)
-// Problem: see README.md in this folder.
-#include <bits/stdc++.h>
+// Reference solution (added automatically).
+
+#include <iostream>
 using namespace std;
 
+int fib(int n) {
+    if (n < 2) return n;
+    return fib(n - 1) + fib(n - 2);
+}
+
 int main() {
-    // TODO: write your solution here
+    int n;
+    cin >> n;
+    cout << fib(n) << endl;
     return 0;
 }
