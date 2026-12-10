@@ -1,9 +1,20 @@
 // Day 60: Reverse a String Using Recursion
-// Problem: see README.md in this folder.
-#include <bits/stdc++.h>
+// Reference solution (added automatically).
+
+#include <iostream>
+#include <string>
 using namespace std;
 
+void reverseRec(string& s, int l, int r) {
+    if (l >= r) return;
+    swap(s[l], s[r]);
+    reverseRec(s, l + 1, r - 1);
+}
+
 int main() {
-    // TODO: write your solution here
+    string s;
+    cin >> s;
+    reverseRec(s, 0, (int)s.size() - 1);
+    cout << s << endl;
     return 0;
 }
