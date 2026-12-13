@@ -1,9 +1,19 @@
 // Day 63: Palindrome Check Using Recursion
-// Problem: see README.md in this folder.
-#include <bits/stdc++.h>
+// Reference solution (added automatically).
+
+#include <iostream>
+#include <string>
 using namespace std;
 
+bool isPal(const string& s, int l, int r) {
+    if (l >= r) return true;
+    if (s[l] != s[r]) return false;
+    return isPal(s, l + 1, r - 1);
+}
+
 int main() {
-    // TODO: write your solution here
+    string s;
+    cin >> s;
+    cout << (isPal(s, 0, (int)s.size() - 1) ? "true" : "false") << endl;
     return 0;
 }
